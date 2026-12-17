@@ -6,7 +6,7 @@ A dark, star-themed **liquid glass** portfolio. Fully responsive, bilingual (Eng
 
 ![Portfolio preview](images/og-image-ultra.jpg)
 
-## Tech stack
+## 🛠️ Tech stack
 
 - HTML5, CSS3 
 - JavaScript
@@ -14,7 +14,7 @@ A dark, star-themed **liquid glass** portfolio. Fully responsive, bilingual (Eng
 - Fonts: Inter, Space Grotesk, IBM Plex Sans Arabic, and [Thmanyah](https://font.thmanyah.com) (Thmanyah Serif Display) for Arabic
 - Hosted on [Vercel](https://vercel.com/)
 
-## Connect
+## 🔗 Connect
 
 - [LinkedIn](https://sa.linkedin.com/in/shatha-almukhaylid)
 - [GitHub](https://github.com/ShathaMK)
